@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Survivors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        
+        <!-- HUD Overlay -->
+        <div id="hud">
+            <div id="hud-left">
+                <div id="health-container">
+                    <div id="health-icon">♥</div>
+                    <div id="health-bar-bg">
+                        <div id="health-bar"></div>
+                    </div>
+                    <span id="health-text">100/100</span>
+                </div>
+                <div id="xp-container">
+                    <div id="xp-icon">★</div>
+                    <div id="xp-bar-bg">
+                        <div id="xp-bar"></div>
+                    </div>
+                    <span id="level-text">LV 1</span>
+                </div>
+            </div>
+            <div id="hud-right">
+                <div id="timer">00:00</div>
+                <div id="kill-count">
+                    <span id="skull-icon">💀</span>
+                    <span id="kills">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Weapons Display -->
+        <div id="weapons-display"></div>
+
+        <!-- Level Up Screen -->
+        <div id="level-up-screen" class="hidden">
+            <div id="level-up-content">
+                <h1>LEVEL UP!</h1>
+                <p>Choose an upgrade:</p>
+                <div id="upgrade-options"></div>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="hidden">
+            <div id="game-over-content">
+                <h1>GAME OVER</h1>
+                <div id="final-stats">
+                    <p>Time Survived: <span id="final-time">00:00</span></p>
+                    <p>Enemies Defeated: <span id="final-kills">0</span></p>
+                    <p>Level Reached: <span id="final-level">1</span></p>
+                </div>
+                <button id="restart-btn">PLAY AGAIN</button>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen">
+            <div id="start-content">
+                <h1 id="game-title">PIXEL<br>SURVIVORS</h1>
+                <p id="subtitle">Survive the endless horde</p>
+                <button id="start-btn">START GAME</button>
+                <div id="controls-info">
+                    <p>WASD or Arrow Keys to move</p>
+                    <p>Attacks are automatic!</p>
+                </div>
+            </div>
+            <div id="floating-pixels"></div>
+        </div>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>
